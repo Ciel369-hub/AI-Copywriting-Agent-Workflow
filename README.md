@@ -38,4 +38,4 @@ To ensure quality control (QA), strictly negative constraints are applied:
 🛠 Usage
 Copy the content of prompts/zh-TW/system_prompt_v2.md into your LLM's "System Instructions" or "Custom Instructions" panel.
 
-Created by Ciel | Focused on AI Application Layer & Workflow Optimization
+Created by Ciel.Z | Focused on AI Application Layer & Workflow Optimization
