@@ -1,6 +1,6 @@
 # AI Copywriting Agent Workflow ✍️
 
-![Status](https://img.shields.io/badge/Status-Production_Ready-success) ![LLM](https://img.shields.io/badge/Compatible_with-GPT4_|_Claude_3.5_|_Gemini-blue)
+![Status](https://img.shields.io/badge/Status-Production_Ready-success) ![LLM](https://img.shields.io/badge/Compatible_with-Grok_|_Gemini-blue))
 
 A production-ready Prompt Engineering workflow designed to generate high-consistency social media content. 
 This project demonstrates how to structure specific "System Prompts" to control LLM output, prevent hallucinations, and maintain brand tone consistency.
